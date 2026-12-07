@@ -1,0 +1,14 @@
+{
+  "name": "09-crypto-portfolio-tracker",
+  "version": "1.0.0",
+  "description": "Track token holdings and estimated USD value using CoinGecko",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "value": "node src/index.js value"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
